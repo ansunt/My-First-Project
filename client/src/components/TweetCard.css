@@ -1,0 +1,182 @@
+.tweet-card {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.tweet-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.tweet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.user-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #14171a;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.verified-badge {
+  color: #1da1f2;
+  font-size: 0.9rem;
+}
+
+.user-handle {
+  color: #657786;
+  font-size: 0.9rem;
+}
+
+.spam-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tweet-content {
+  margin: 16px 0;
+  line-height: 1.6;
+  color: #14171a;
+  font-size: 1rem;
+  word-wrap: break-word;
+}
+
+.tweet-meta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #657786;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.separator {
+  opacity: 0.5;
+}
+
+.view-on-x {
+  color: #1da1f2;
+  font-weight: 600;
+}
+
+.view-on-x:hover {
+  text-decoration: underline;
+}
+
+.tweet-metrics {
+  display: flex;
+  gap: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #e1e8ed;
+}
+
+.metric {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #657786;
+  font-size: 0.9rem;
+}
+
+.spam-flags {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e1e8ed;
+}
+
+.spam-flags details {
+  cursor: pointer;
+}
+
+.spam-flags summary {
+  color: #657786;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 0;
+}
+
+.spam-flags summary:hover {
+  color: #14171a;
+}
+
+.spam-flags ul {
+  margin-top: 8px;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.spam-flags li {
+  padding: 6px 0;
+  font-size: 0.85rem;
+  color: #657786;
+  line-height: 1.4;
+}
+
+.spam-flags li::before {
+  content: '• ';
+  color: #657786;
+}
+
+.flag-low {
+  color: #ffc107;
+}
+
+.flag-medium {
+  color: #ff9800;
+}
+
+.flag-high {
+  color: #f44336;
+}
+
+@media (max-width: 768px) {
+  .tweet-card {
+    padding: 16px;
+  }
+
+  .user-avatar {
+    width: 40px;
+    height: 40px;
+  }
+
+  .tweet-metrics {
+    gap: 12px;
+  }
+
+  .metric {
+    font-size: 0.85rem;
+  }
+}
